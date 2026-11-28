@@ -1,46 +1,36 @@
-<h3 align="center">Sahil Singh</h3>
+# Sahil Singh
 
-<p align="center">
-  <b>Android × Machine Learning</b> · B.Tech CS&amp;IT '27 · KIET Group of Institutions, Ghaziabad<br>
-  <i>I build apps that run ML where there is no network.</i>
-</p>
+Final-year B.Tech student — Computer Science & Information Technology, KIET Group of Institutions, Ghaziabad (2023–2027).
 
-<p align="center">
-  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-2.0-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin"></a>
-  <a href="https://developer.android.com/compose"><img src="https://img.shields.io/badge/Jetpack_Compose-Material_3-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"></a>
-  <a href="https://www.tensorflow.org/lite"><img src="https://img.shields.io/badge/TensorFlow_Lite-on--device-FF6F00?logo=tensorflow&logoColor=white" alt="TensorFlow Lite"></a>
-  <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white" alt="Python"></a>
-  <a href="https://pytorch.org"><img src="https://img.shields.io/badge/PyTorch-ResNet--50-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"></a>
-</p>
+Interested in software engineering and problem-solving. I build practical things: Android apps, web dashboards, and Python tools.
 
----
+## Skills
 
-### 🌾 What I'm building
+**Languages:** Python, C++
+**Web:** HTML, CSS, JavaScript
+**Database:** SQL, DBMS
+**Fundamentals:** Data Structures & Algorithms, OOP, Operating Systems, Computer Networks
 
-**[CropSense](https://github.com/sahilsingh2109/Plant-diseases-Detection)** — my B.Tech major project. Point your phone camera at a leaf: it tells you the crop, the disease, and how confident it is — in seconds, **fully offline**. Two TensorFlow Lite models live inside the APK (~18 MB), a leaf-gate model rejects non-leaf photos before diagnosis, and images never leave the phone. Built for farms, where connectivity can't be assumed.
+## Projects
 
-<a href="https://github.com/sahilsingh2109/Plant-diseases-Detection">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sahilsingh2109&repo=Plant-diseases-Detection" alt="CropSense — Plant Disease Detection" width="480">
-</a>
+**CropSense — Plant Disease Detection** (2026) — [github.com/sahilsingh2109/Plant-diseases-Detection](https://github.com/sahilsingh2109/Plant-diseases-Detection)
 
-**Under the hood:** ResNet-50 transfer learning on the PlantVillage dataset (38 classes, 14 crops), reproducible one-click Colab training with Grad-CAM visualizations and a normalized confusion matrix, plus GitHub Actions CI that ships signed release APKs on every tag.
+Android app (Kotlin, Jetpack Compose, TensorFlow Lite) that identifies plant diseases from leaf images — works fully offline, validates that the photo is a leaf before classifying, and covers 38 diseases across 14 crops. Built with MVVM architecture; the model uses ResNet-50 trained on the PlantVillage dataset.
 
----
+**Weather Dashboard** (Sep 2025 – Dec 2025)
 
-### 📈 Consistency
+Web dashboard (Python, HTML, CSS) using the OpenWeather API to display real-time weather information and forecasts in a responsive interface.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sahilsingh2109&hide_border=true&locale=en" alt="GitHub streak" width="480">
-</p>
+## Patent
 
----
+**Co-inventor — Published Indian Patent Application** (2026) — *System and Method for Detecting and Attributing Bitcoin Mixing-Service Activity in Blockchain Transactions* (Application No. 202611111908 A, published 23 October 2026).
 
-### 🧭 Now
+## Activities
 
-- 🎓 Finishing B.Tech (2023–27), Computer Science & IT — KIET Group of Institutions, Ghaziabad
-- 🌱 CropSense: refining crop-label formatting, full-resolution camera capture, and light theme
-- 📄 YUKTI (National Innovation Repository, Ministry of Education) registration for the project
+- Technical Lead — Python & Development, GDG KIET (Jul 2024 – Sep 2025)
+- Delegate — KIET Model United Nations 2024 (Republic of Korea)
+- Volunteer — National Service Scheme (Sep 2024 – Present)
 
-### 📫 Reach me
+## Contact
 
-`sahil005singh@gmail.com`
+sahil005singh@gmail.com
